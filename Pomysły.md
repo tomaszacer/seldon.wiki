@@ -3,3 +3,6 @@ Dodać drapieżnika automatycznego, który wykrywałby ofiary. Im więcej ofiar,
 
 2.
 Drapieżnik jakby odpycha ofiary.
+
+3.
+Wiele wymiarów x, y, z, kolor, kształt...
