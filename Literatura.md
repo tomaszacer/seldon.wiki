@@ -17,3 +17,8 @@ http://www.red3d.com/cwr/boids/
 
 6.
 http://www.kfish.org/boids/pseudocode.html
+
+7.
+Reactive Messaging Patterns with the Actor Model: Applications and Integration in Scala and Akka 1st Edition
+by Vaughn Vernon  (Author)
+http://www.amazon.com/gp/product/0133846830/ref=s9_simh_gw_g14_i1_r?pf_rd_m=ATVPDKIKX0DER&pf_rd_s=desktop-1&pf_rd_r=0T3GC57M24YDG6RRAPBM&pf_rd_t=36701&pf_rd_p=2079475242&pf_rd_i=desktop
